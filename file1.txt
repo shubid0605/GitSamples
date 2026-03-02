@@ -1,2 +1,4 @@
-Initial project CR002
+Initial project CR002, 
+added new line to modify the file
 Modified file for project CR002
+
